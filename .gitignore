@@ -1,0 +1,44 @@
+# ---------------------------------
+# Node Modules
+# ---------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------------------------------
+# Build / Cache / Temp
+# ---------------------------------
+dist/
+build/
+.cache/
+.tmp/
+
+# ---------------------------------
+# Environment / Secrets
+# ---------------------------------
+frontend/js/config.js
+
+# ---------------------------------
+# Editor / System Files
+# ---------------------------------
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+
+# Swap files
+*.swp
+*.swo
+
+# ---------------------------------
+# Deploy / Frameworks
+# ---------------------------------
+.vercel/
+.netlify/
